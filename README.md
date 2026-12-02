@@ -1,50 +1,71 @@
-# Desarrollo de Interfaces
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Interface Development: DI, 2nd year of DAM, Java Swing and NetBeans" width="100%">
+</p>
 
-Prácticas y apuntes del módulo Desarrollo de Interfaces (DI), 2º DAM, curso 2026-27, IES Isidra de Guzmán.
+<p align="center"><b>Practicals and notes for Interface Development (DI): human-computer interaction, usability and Java Swing.</b></p>
 
-Hay dos fuentes de material:
+2nd year of DAM, 2026-27, IES Isidra de Guzmán. The material comes from two sources:
 
-- **Aula virtual del módulo (DAM2-DI, EducaMadrid)**: lo que se da en clase y se evalúa. Las prácticas son en **Java con Swing y NetBeans**.
-- **Curso abierto *Interfaces de Usuario (2021)* de la UC3M** (OCW), completo: <https://ocw.uc3m.es/course/view.php?id=268>. Es la teoría que enlaza la Unidad 1 y 4 del aula virtual. Sus prácticas usan HTML5, CSS3, JavaScript y jQuery. El índice del curso está en [`guia-de-aprendizaje.png`](guia-de-aprendizaje.png).
+| Source | Role |
+| --- | --- |
+| Module virtual classroom (DAM2-DI, EducaMadrid) | What is taught and assessed in class. Practicals use **Java with Swing and NetBeans**. |
+| UC3M open course *Interfaces de Usuario* (2021), [OCW](https://ocw.uc3m.es/course/view.php?id=268) | Theory linked from units 1 and 4 of the virtual classroom. Its practicals use HTML5, CSS3, JavaScript and jQuery; the course index is in [`guia-de-aprendizaje.png`](guia-de-aprendizaje.png). |
 
-## Aula virtual
+---
 
-| Carpeta | Qué hay |
-|---|---|
-| [`unidad-1-y-4-interfaces-de-usuario-y-usabilidad/`](unidad-1-y-4-interfaces-de-usuario-y-usabilidad/) | Psicología de los colores. Teoría: temas 1 a 5 del curso de la UC3M |
-| [`unidad-2-editores-visuales-netbeans/`](unidad-2-editores-visuales-netbeans/) | Aplicaciones en Java con interfaz gráfica de usuario con NetBeans. [`calculadora-simple/`](unidad-2-editores-visuales-netbeans/calculadora-simple/): ejemplo de referencia en Swing, comentado línea a línea (proyecto Maven para NetBeans) |
+## Virtual classroom
 
-Enlaces del aula virtual:
+| Folder | Contents |
+| --- | --- |
+| [`unidad-1-y-4-interfaces-de-usuario-y-usabilidad/`](unidad-1-y-4-interfaces-de-usuario-y-usabilidad/) | Colour psychology; theory from topics 1 to 5 of the UC3M course |
+| [`unidad-2-editores-visuales-netbeans/`](unidad-2-editores-visuales-netbeans/) | Java applications with a graphical user interface in NetBeans; [`calculadora-simple/`](unidad-2-editores-visuales-netbeans/calculadora-simple/) is the Swing reference example, commented line by line (Maven project for NetBeans) |
 
-- Unidad 1 y 4: vídeo [*Tu cerebro te miente 400 veces al día*](https://www.youtube.com/watch?v=GUWC3Nr_AZ8).
-- Unidad 2: [*Introduction to Programming Using Java, Version 9.0, Swing Edition*](https://math.hws.edu/javanotes-swing/) (Javanotes, David J. Eck). Copia en PDF de la versión 9.0 (2022) en [`recursos/libros/swing/javanotes-9-swing-edition.pdf`](recursos/libros/swing/javanotes-9-swing-edition.pdf), con licencia CC BY-NC-SA 4.0. Si sale una versión nueva, se descarga desde ese enlace.
-- Unidad 2: [Libros sobre Java Swing](https://freecomputerbooks.com/javaGuiBooks.html) en freecomputerbooks. Muchas de sus descargas son copias no autorizadas de libros comerciales; los gratuitos de verdad son estos:
-  - [Creating a GUI With Swing](https://docs.oracle.com/javase/tutorial/uiswing/index.html), tutorial oficial de Oracle.
-  - [Java Programming Tutorial: GUI Programming](https://www3.ntu.edu.sg/home/ehchua/programming/java/j4a_gui.html), Chua Hock Chuan (NTU Singapur).
+<details>
+<summary><b>Links from the virtual classroom</b></summary>
+
+- Units 1 and 4: video [*Tu cerebro te miente 400 veces al día*](https://www.youtube.com/watch?v=GUWC3Nr_AZ8).
+- Unit 2: [*Introduction to Programming Using Java, Version 9.0, Swing Edition*](https://math.hws.edu/javanotes-swing/) (Javanotes, David J. Eck). A PDF of version 9.0 (2022) is in [`recursos/libros/swing/javanotes-9-swing-edition.pdf`](recursos/libros/swing/javanotes-9-swing-edition.pdf) under CC BY-NC-SA 4.0; download newer versions from that link.
+- Unit 2: [Java Swing books](https://freecomputerbooks.com/javaGuiBooks.html) on freecomputerbooks. Many of its downloads are unauthorised copies of commercial books; these are genuinely free:
+  - [Creating a GUI With Swing](https://docs.oracle.com/javase/tutorial/uiswing/index.html), Oracle's official tutorial.
+  - [Java Programming Tutorial: GUI Programming](https://www3.ntu.edu.sg/home/ehchua/programming/java/j4a_gui.html), Chua Hock Chuan (NTU Singapore).
   - [Java Swing Tutorial](https://zetcode.com/javaswing/), Jan Bodnar (ZetCode).
 
-## Curso de la UC3M
+</details>
 
-| Carpeta | Qué hay |
-|---|---|
-| [`tema-1-interaccion-persona-ordenador/`](tema-1-interaccion-persona-ordenador/) | Apunte 1.1 y ejercicios del Modelo de Norman (enunciados, soluciones y resueltos) |
-| [`tema-2-interfaces-de-usuario/`](tema-2-interfaces-de-usuario/) | Apuntes 2.1 a 2.4 (interfaces, usabilidad, metodología y prototipado, accesibilidad) y ejercicios de HTA, GOMS y KLM |
-| [`tema-3-interfaces-de-usuario-web/`](tema-3-interfaces-de-usuario-web/) | Apuntes 3.1 y 3.2 (diseño web y sus principios) y ejercicios de prototipado y heurísticas de Nielsen |
-| [`tema-4-la-interaccion-con-las-interfaces/`](tema-4-la-interaccion-con-las-interfaces/) | Apuntes 4.1 (diseño de la interacción) y 4.2 (métodos de evaluación e inspección) |
-| [`tema-5-interfaces-de-usuario-avanzadas/`](tema-5-interfaces-de-usuario-avanzadas/) | Apunte 5.1 (paradigmas de interacción) |
-| [`practicas/`](practicas/) | `tecnologias-web.pdf` (HTML5, CSS3, JavaScript y jQuery, base de todas las prácticas) y una carpeta por práctica: 1 HTML5 y CSS3, 2 JavaScript y jQuery, 3 metodología de diseño y prototipado |
-| [`caso-practico/`](caso-practico/) | Enunciado del caso práctico (tema 4) |
-| [`recursos/`](recursos/) | Libros de consulta para todo el curso en `libros/`: Swing (Javanotes 9), JavaFX y gráficos por computador |
-| [`examen/`](examen/) | Preparación de mi examen: guía de estudio (`guia-estudio-examen-di.md` y `.pdf`), el PDF de repaso con índice enlazado, esquemas y banco de 85 preguntas (`repaso-examen-di.pdf`, generado desde `repaso/` con `herramientas-repaso/generar.py`) y tres proyectos Maven de apoyo para NetBeans: `calculadora-clasica/` (estilo Windows), `componentes-propios/` (`CampoNumerico` y `Semaforo`) y `simulador-torrent/` (torrent mínimo, con menú y con tabla). No confundir con `examenes/`, que son los de otros años |
-| [`examenes/`](examenes/) | Exámenes de toda la asignatura de las convocatorias ordinarias de enero de 2016, 2017 y 2018, con sus soluciones |
+---
 
-## Recursos
+## UC3M course
 
-Libros gratuitos y con licencia que permite redistribuirlos, descargados de la web de su autor o proyecto. Para buscar una versión nueva, usa el enlace de la fuente.
+| Folder | Contents |
+| --- | --- |
+| [`tema-1-interaccion-persona-ordenador/`](tema-1-interaccion-persona-ordenador/) | Note 1.1 and Norman model exercises (briefs, solutions and worked answers) |
+| [`tema-2-interfaces-de-usuario/`](tema-2-interfaces-de-usuario/) | Notes 2.1 to 2.4 (interfaces, usability, methodology and prototyping, accessibility) and HTA, GOMS and KLM exercises |
+| [`tema-3-interfaces-de-usuario-web/`](tema-3-interfaces-de-usuario-web/) | Notes 3.1 and 3.2 (web design and its principles) and exercises on prototyping and Nielsen's heuristics |
+| [`tema-4-la-interaccion-con-las-interfaces/`](tema-4-la-interaccion-con-las-interfaces/) | Notes 4.1 (interaction design) and 4.2 (evaluation and inspection methods) |
+| [`tema-5-interfaces-de-usuario-avanzadas/`](tema-5-interfaces-de-usuario-avanzadas/) | Note 5.1 (interaction paradigms) |
+| [`practicas/`](practicas/) | `tecnologias-web.pdf` (HTML5, CSS3, JavaScript and jQuery, the basis of every practical) and one folder per practical: 1 HTML5 and CSS3, 2 JavaScript and jQuery, 3 design methodology and prototyping |
+| [`caso-practico/`](caso-practico/) | Case study brief (topic 4) |
+| [`recursos/`](recursos/) | Reference books for the whole course in `libros/`: Swing (Javanotes 9), JavaFX and computer graphics |
+| [`examen/`](examen/) | My exam preparation: study guide (`guia-estudio-examen-di.md` and `.pdf`), the review PDF with a linked index, diagrams and a bank of 85 questions (`repaso-examen-di.pdf`, built from `repaso/` with `herramientas-repaso/generar.py`), and three supporting Maven projects for NetBeans: `calculadora-clasica/` (Windows style), `componentes-propios/` (`CampoNumerico` and `Semaforo`) and `simulador-torrent/` (minimal torrent client with menu and table). Not to be confused with `examenes/`, which holds past papers |
+| [`examenes/`](examenes/) | Past papers for the whole subject from the January 2016, 2017 and 2018 sittings, with solutions |
 
-| Archivo | Libro | Licencia | Fuente |
-|---|---|---|---|
-| [`recursos/libros/swing/javanotes-9-swing-edition.pdf`](recursos/libros/swing/javanotes-9-swing-edition.pdf) | *Introduction to Programming Using Java*, v9.0 Swing Edition (2022), David J. Eck. Java 17 con Swing | CC BY-NC-SA 4.0 | <https://math.hws.edu/javanotes-swing/> |
-| [`recursos/libros/javafx/learning-javafx-rip-tutorial.pdf`](recursos/libros/javafx/learning-javafx-rip-tutorial.pdf) | *Learning JavaFX*, contribuyentes de Stack Overflow | CC BY-SA | <https://riptutorial.com/ebook/javafx> |
+---
+
+## Resources
+
+Free books whose licence allows redistribution, downloaded from the author's or project's website. Use the source link to look for newer versions.
+
+| File | Book | Licence | Source |
+| --- | --- | --- | --- |
+| [`recursos/libros/swing/javanotes-9-swing-edition.pdf`](recursos/libros/swing/javanotes-9-swing-edition.pdf) | *Introduction to Programming Using Java*, v9.0 Swing Edition (2022), David J. Eck; Java 17 with Swing | CC BY-NC-SA 4.0 | <https://math.hws.edu/javanotes-swing/> |
+| [`recursos/libros/javafx/learning-javafx-rip-tutorial.pdf`](recursos/libros/javafx/learning-javafx-rip-tutorial.pdf) | *Learning JavaFX*, Stack Overflow contributors | CC BY-SA | <https://riptutorial.com/ebook/javafx> |
 | [`recursos/libros/javafx/javafx-documentation-project.pdf`](recursos/libros/javafx/javafx-documentation-project.pdf) | *JavaFX Documentation Project* | CC BY-NC-ND 4.0 | <https://fxdocs.github.io/docs/html5/> |
 | [`recursos/libros/graficos/introduction-to-computer-graphics-1-4.pdf`](recursos/libros/graficos/introduction-to-computer-graphics-1-4.pdf) | *Introduction to Computer Graphics*, v1.4 (2023), David J. Eck | CC BY-NC-SA 4.0 | <https://math.hws.edu/graphicsbook/> |
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
