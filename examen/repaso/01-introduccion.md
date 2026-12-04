@@ -15,7 +15,7 @@
 ```
 
 | Parte | Qué entra | Dónde está en este repaso |
-|---|---|---|
+| --- | --- | --- |
 | Test (40 %) | Todo el curso *Interfaces de Usuario* de la UC3M (temas 1 a 5), la psicología del color y la teoría de Swing y NetBeans de la Unidad 2 | Apartados 2 a 12 y banco de test del apartado 16 |
 | Práctica (60 %) | Las dos actividades hechas en clase con NetBeans: la calculadora clásica y la interfaz de un torrent que simula una descarga | Apartados 13 a 15 |
 
@@ -56,7 +56,7 @@ Cómo moverte por el PDF:
 Acertar suma 1 y fallar resta ⅓. Lo que decide si contestas es **cuántas opciones puedes descartar con seguridad**:
 
 | Situación | Probabilidad de acertar | Ganancia media | Qué hacer |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | No descartas ninguna | 1 de 4 | ¼ − ¾ · ⅓ = **0** | En blanco: de media no ganas nada y te ahorras la mala suerte |
 | Descartas una | 1 de 3 | ⅓ − ⅔ · ⅓ = **+0,11** | Contesta |
 | Descartas dos | 1 de 2 | ½ − ½ · ⅓ = **+0,33** | Contesta siempre |

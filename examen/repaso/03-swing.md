@@ -3,7 +3,7 @@
 ## AWT y Swing
 
 | | AWT (`java.awt`) | Swing (`javax.swing`) |
-|---|---|---|
+| --- | --- | --- |
 | Qué es | La biblioteca gráfica original | Construida **encima** de AWT |
 | Componentes | «Pesados»: los dibuja el sistema operativo | «Ligeros»: los dibuja Java; se ven igual en todos los sistemas |
 | Nombres | `Button`, `Frame`, `Label` | Empiezan por **J**: `JButton`, `JFrame`, `JLabel` |
@@ -43,7 +43,7 @@ Una interfaz Swing es un **árbol**: la ventana contiene paneles y los paneles c
 ```
 
 | Clase | Qué es |
-|---|---|
+| --- | --- |
 | `JFrame` | Ventana principal con barra de título |
 | `JDialog` | Cuadro de diálogo; puede ser modal |
 | `JPanel` | Contenedor para agrupar |
@@ -81,7 +81,7 @@ Un *layout manager* decide **posición y tamaño** de los componentes de un cont
 ```
 
 | *Layout* | Cómo coloca | Por defecto en |
-|---|---|---|
+| --- | --- | --- |
 | `FlowLayout` | En fila; salta de línea si no cabe. Respeta el tamaño preferido | **`JPanel`** |
 | `BorderLayout` | Cinco zonas; el centro se lleva el espacio sobrante | **`JFrame`** (su *content pane*) |
 | `GridLayout` | Rejilla con **todas las celdas iguales** | |
@@ -114,7 +114,7 @@ Swing está **dirigido por eventos**: el programa no sigue un orden fijo, espera
 ```
 
 | Evento | Interfaz oyente | Método | Cuándo |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `ActionEvent` | `ActionListener` | `actionPerformed` | Clic en botón, **Intro** en un `JTextField`, elegir opción de **menú**, tic de un `javax.swing.Timer` |
 | `MouseEvent` | `MouseListener` | `mouseClicked`, `mousePressed`, `mouseReleased`, `mouseEntered`, `mouseExited` | Ratón |
 | `KeyEvent` | `KeyListener` | `keyPressed`, `keyReleased`, `keyTyped` | Teclado |
@@ -185,7 +185,7 @@ Swing **no es seguro frente a hilos**: todo lo que crea o cambia la interfaz deb
 ```
 
 | Zona | Para qué |
-|---|---|
+| --- | --- |
 | **Projects** | Árbol de proyectos y ficheros |
 | **Navigator** | Árbol de componentes del formulario. **Imprescindible**: cambiar *layouts*, menús, orden y nombres |
 | **Palette** | Componentes para arrastrar |
@@ -201,7 +201,7 @@ Swing **no es seguro frente a hilos**: todo lo que crea o cambia la interfaz deb
 - NetBeans usa **nombres completos** (`javax.swing.JButton`) en el código generado, sin `import`.
 
 | Acción | Tecla |
-|---|---|
+| --- | --- |
 | *Run Project* | **F6** (la primera vez pregunta la clase principal) |
 | *Run File* (solo este fichero) | **Mayús + F6** |
 | *Build Project* | **F11** |
@@ -237,7 +237,7 @@ ventana.setVisible(true);
 ```
 
 | Método | Qué hace | Si se olvida |
-|---|---|---|
+| --- | --- | --- |
 | `setDefaultCloseOperation(EXIT_ON_CLOSE)` | Cerrar la ventana termina el programa | Por defecto es `HIDE_ON_CLOSE`: se oculta y el proceso sigue vivo |
 | `pack()` | Ajusta la ventana al tamaño preferido del contenido | Sale diminuta (alternativa: `setSize`) |
 | `setLocationRelativeTo(null)` | Centra en la pantalla | Sale arriba a la izquierda |
