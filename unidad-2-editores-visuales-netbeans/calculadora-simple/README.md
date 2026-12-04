@@ -2,7 +2,7 @@
 
 Ejemplo de referencia para repasar la Unidad 2. Está basado en `SimpleCalc`, de **Javanotes 9 Swing Edition** (capítulo 6, en [`recursos/libros/swing/javanotes-9-swing-edition.pdf`](../../recursos/libros/swing/javanotes-9-swing-edition.pdf)). Está traducido y comentado línea a línea. Todo el código está en [`Calculadora.java`](src/main/java/es/isidraguzman/di/calculadora/Calculadora.java).
 
-```
+```text
 ┌──────────────────────────────┐
 │        x = [ 0         ]     │  ← panelX  (FlowLayout)
 │        y = [ 0         ]     │  ← panelY  (FlowLayout)
@@ -29,7 +29,7 @@ Desde terminal (con el JDK 17 o superior en el PATH): `mvn package` y después `
 ## Conceptos que tienes que saber explicar
 
 | Concepto | Dónde se ve | En una frase |
-|---|---|---|
+| --- | --- | --- |
 | Contenedor y componentes | `JFrame`, `JPanel`, `JButton`… | Los paneles contienen componentes, y se pueden anidar paneles dentro de paneles |
 | Layout manager | `GridLayout`, `FlowLayout` | Decide el tamaño y la posición de cada componente; no se colocan a mano con coordenadas |
 | Evento y oyente | `addActionListener(this)` + `actionPerformed` | El botón avisa al oyente registrado cuando se pulsa |
