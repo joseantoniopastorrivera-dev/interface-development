@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD024 MD025 MD029 MD036 -->
 # NetBeans desde cero (usuario «examen»)
 
 ## Qué te vas a encontrar
@@ -40,7 +41,7 @@ El día del examen entras con un usuario nuevo, «examen». NetBeans arranca **c
 ## Las cinco acciones del editor visual
 
 | Quiero… | Cómo |
-|---|---|
+| --- | --- |
 | Cambiar el *layout* de un contenedor | En el **Navigator**, clic derecho sobre el `JFrame` o el `JPanel` › ***Set Layout*** › *Border Layout*, *Grid Layout*… |
 | Configurar el `GridLayout` (filas, columnas) | En el Navigator, despliega el panel y selecciona el nodo **GridLayout** › *Properties*: *Rows*, *Columns*, *Horizontal Gap*, *Vertical Gap* |
 | Elegir la zona de `BorderLayout` (norte, centro…) | Selecciona el componente › *Properties* › apartado ***Layout*** › ***Direction***: *North*, *Center*… |
@@ -298,7 +299,7 @@ botonMR.setEnabled(false);
 ## Explicación línea a línea
 
 | Nº | Qué hace y por qué así |
-|---|---|
+| --- | --- |
 | 1 | `double` y no `int`: admite decimales y `7 ÷ 2` da 3,5 |
 | 2 | Guardar la operación como texto permite usar el mismo símbolo que el botón. `null` significa «no hay operación pendiente» |
 | 3 | La bandera más importante: tras pulsar un operador o «=», la siguiente cifra **sustituye** el visor en vez de añadirse |
@@ -329,7 +330,7 @@ botonMR.setEnabled(false);
 ## Cómo demostrarlo
 
 | Pulsa | Debe salir | Qué demuestra |
-|---|---|---|
+| --- | --- | --- |
 | `2 + 3 =` | 5 | Lo básico |
 | `2 + 3 + 4 =` | 9 | Encadenar operaciones |
 | `7 ÷ 2 =` | 3,5 | Decimales con coma |
@@ -381,7 +382,7 @@ java.awt.Toolkit.getDefaultToolkit().getSystemClipboard()
 ## Preguntas que te puede hacer el profesor
 
 | Pregunta | Respuesta |
-|---|---|
+| --- | --- |
 | ¿Por qué un solo método para todos los botones? | Porque todos hacen lo mismo con distinto dato: el texto del botón llega en `getActionCommand()`. Menos código repetido y un solo sitio que mantener |
 | ¿Por qué `GridLayout` en el teclado? | Celdas iguales que crecen juntas al redimensionar. Con *Free Design* habría que alinear 24 botones a mano |
 | ¿Por qué `BorderLayout` en la ventana? | El visor arriba con su altura natural y el teclado en el centro, que se lleva todo el espacio que sobra |
@@ -476,7 +477,7 @@ No intentes hacerlo todo de golpe. Cada capa compila y se puede enseñar:
 **Eventos** (doble clic en cada botón; en las opciones de menú, clic derecho en el Navigator › *Events › Action › actionPerformed*). Cada método solo llama a uno de los métodos de lógica:
 
 | Componente | Su método llama a |
-|---|---|
+| --- | --- |
 | `botonIniciar`, `opcionIniciar` | `iniciar();` |
 | `botonPausar`, `opcionPausar` | `pausar();` |
 | `botonCancelar`, `opcionCancelar` | `cancelar();` |
@@ -605,7 +606,7 @@ private void salir() {
 ## Explicación línea a línea
 
 | Nº | Qué hace y por qué así |
-|---|---|
+| --- | --- |
 | 1 | Constante: cada cuánto avanza la simulación. 200 ms = 5 veces por segundo, suficiente para que la barra se mueva fluida |
 | 2 | **`javax.swing.Timer`**: cada 200 ms ejecuta `avanzar()` **en el hilo de Swing**, así que puede tocar la interfaz sin peligro. Se escribe con el paquete completo para no confundirlo con `java.util.Timer` |
 | 3 | El estado como texto sirve a la vez para la lógica y para la barra de estado. En el proyecto de referencia son constantes (`DESCARGANDO`, `PAUSADA`…) para no equivocarse al escribirlas |
@@ -693,7 +694,7 @@ public class TorrentMinimo extends JFrame {
 ## Cómo demostrarlo
 
 | Haz | Debe pasar | Heurística que enseñas |
-|---|---|---|
+| --- | --- | --- |
 | Abrir la aplicación | «Pausar» y «Cancelar» desactivados; barra de estado «Parada» | 5. Prevención de errores |
 | Pulsar Iniciar | La barra avanza, cambian velocidad, pares y tiempo restante; estado «Descargando…» | 1. Visibilidad del estado |
 | Pulsar Pausar | Se para; el botón pasa a «Reanudar» | 3. Control y libertad; 6. Reconocimiento |
@@ -730,7 +731,7 @@ catch (java.io.IOException ex) { barraEstado.setText("No se pudo abrir la carpet
 ## Preguntas que te puede hacer el profesor
 
 | Pregunta | Respuesta |
-|---|---|
+| --- | --- |
 | ¿Por qué un `Timer` y no un bucle con `sleep`? | El bucle bloquea el hilo de eventos: la ventana no se repinta ni responde. El `Timer` de Swing ejecuta cada tic en ese hilo, pero cortito, y entre tics Swing sigue atendiendo |
 | ¿Qué diferencia hay entre `javax.swing.Timer` y `java.util.Timer`? | El de Swing ejecuta su oyente en el EDT y puede tocar la interfaz; el de `java.util` usa otro hilo y tocar componentes desde ahí no es seguro |
 | ¿Por qué la barra de menú no va en `NORTH`? | Porque un `JFrame` tiene un sitio propio para ella, `setJMenuBar`, fuera del *content pane*. En `NORTH` va la barra de herramientas |

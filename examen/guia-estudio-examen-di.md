@@ -1,9 +1,10 @@
+<!-- markdownlint-disable-file MD024 MD025 MD028 -->
 # Cómo es el examen y cómo usar esta guía
 
 ## El examen
 
 | Parte | Qué es | Qué hay que llevar preparado |
-|---|---|---|
+| --- | --- | --- |
 | Test | 20 preguntas, 4 opciones. Cada fallo resta 0,33. En blanco no resta. | Partes I y II de esta guía y el banco de preguntas |
 | Práctica 1 | Componentes: cómo se hace un componente | Parte III |
 | Práctica 2 | Una interfaz con Java Swing. Simulada (tipo BitTorrent) o con una función sencilla que sí funcione (tipo calculadora) | Parte IV |
@@ -30,7 +31,7 @@ Todo el código de esos proyectos está comentado línea a línea. En esta guía
 Con 4 opciones, acertar suma 1 y fallar resta 1/3. Lo que importa es cuántas opciones puedes descartar con seguridad:
 
 | Situación | Probabilidad de acertar | Ganancia media por pregunta | Qué hacer |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | No descartas ninguna | 1 de 4 | 0,25 − 0,75 × 0,33 = **0** | Da igual de media. Mejor en blanco: no ganas nada y te evitas la mala suerte |
 | Descartas una | 1 de 3 | 0,33 − 0,67 × 0,33 = **+0,11** | Contesta |
 | Descartas dos | 1 de 2 | 0,50 − 0,50 × 0,33 = **+0,33** | Contesta siempre |
@@ -57,7 +58,7 @@ Un producto interactivo se diseña pensando en quién lo va a usar, qué tareas 
 ### Factores para que un objeto se pueda usar
 
 | Factor | Qué significa | Ejemplo |
-|---|---|---|
+| --- | --- | --- |
 | Visibilidad | Los controles se ven | Un botón que no está escondido en un submenú |
 | Causalidad | Se ve el efecto de lo que haces | Pulsas y algo cambia de inmediato |
 | Restricciones visibles | El diseño impide el uso incorrecto | Una puerta que solo se puede empujar por un lado |
@@ -76,7 +77,7 @@ Los controles tienen que ser **visibles**, mostrar bien sus **efectos** (causali
 - La IPO es **multidisciplinar**.
 
 | Año | Hito (según los apuntes) |
-|---|---|
+| --- | --- |
 | 1963 | Primer ratón (Douglas Engelbart, Stanford) |
 | 1968 | *The Demo* de Engelbart |
 | 1981 | Primer dispositivo comercial con ratón: Xerox Star 8010 |
@@ -97,7 +98,7 @@ Desarrollar o mejorar en un sistema:
 ### Vocabulario del modelo de interacción
 
 | Término | Definición | Ejemplo |
-|---|---|---|
+| --- | --- | --- |
 | Dominio | Área de habilidad y conocimiento del mundo real | Administración pública |
 | Meta | **Qué** quiere conseguir el usuario | Realizar una solicitud |
 | Tarea | **Cómo** conseguir la meta con un dispositivo concreto | Por carta o por email |
@@ -111,7 +112,7 @@ Don Norman, *The Design of Everyday Things* (1988). Es quien habla de **Diseño 
 Siete etapas:
 
 | | Ejecución | | Evaluación |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | Establece la **meta** | 5 | **Percibe** el estado del mundo |
 | 2 | Formula la **intención** | 6 | **Interpreta** el estado del mundo |
 | 3 | **Especifica** las acciones | 7 | **Evalúa** el estado respecto a la meta |
@@ -147,7 +148,7 @@ Los tres «héroes» de la IPO que citan los apuntes: **Don Norman**, **Ben Shne
 Nueve tipos:
 
 | Tipo | Lo esencial |
-|---|---|
+| --- | --- |
 | 1. Comandos | Terminal. Eficiente, precisa y veloz, pero difícil de aprender. Alternativa para personas con discapacidad visual |
 | 2. WIMP y GUI | Ventanas, iconos, menús y puntero. La primera WIMP la diseñó **Xerox** |
 | 3. Multimedia | Combina varios medios. Mejora el aprendizaje y la aceptación |
@@ -171,7 +172,7 @@ Se inventaron para superar el límite físico de la pantalla. Formas de organiza
 ### MDI, SDI y TDI
 
 | | MDI (*Multiple Document Interface*) | SDI (*Single Document Interface*) | TDI (*Tabbed Document Interface*) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Centrada en | La **aplicación** | El **documento** | Variante de MDI con **pestañas** (*workbook*) |
 | Cómo funciona | Una ventana principal contiene todos los documentos | Una ventana principal nueva por cada documento | Se cambia de documento con pestañas |
 | Ventajas | Conserva recursos, espacio de trabajo coordinado, varios documentos a la vista | Menús y barras reflejan lo que ve el usuario, menos complejidad visual | |
@@ -195,7 +196,7 @@ Espacio para funciones relacionadas pero secundarias: propiedades de un objeto, 
 Más fáciles de aprender y recordar que los comandos. La correspondencia entre el icono y lo que representa puede ser:
 
 | Tipo | Ejemplo |
-|---|---|
+| --- | --- |
 | **Similar** | La imagen de un fichero para un fichero |
 | **Analógica** | Unas tijeras para «cortar» |
 | **Arbitraria** | Una X para «borrar» |
@@ -243,7 +244,7 @@ Leyes de la **Gestalt** («el todo es diferente de la suma de las partes»):
 **Memoria:**
 
 | Tipo | Características |
-|---|---|
+| --- | --- |
 | Sensorial | Icónica, ambiental y del tacto |
 | Corto plazo | Fugaz y limitada: hasta **30 segundos** y **7 ± 2 elementos** |
 | Largo plazo | Tiempo indefinido y capacidad ilimitada |
@@ -251,7 +252,7 @@ Leyes de la **Gestalt** («el todo es diferente de la suma de las partes»):
 **Razonamiento:**
 
 | Tipo | Qué es | Ejemplo de los apuntes |
-|---|---|---|
+| --- | --- | --- |
 | Deductivo | Derivación lógica | Pedro es una persona; las personas comen pescado; Pedro come pescado |
 | Inductivo | Generalizar a partir de casos | Veo un avión con hélices; todos los aviones las tienen |
 | Abductivo | Explicar un efecto observado | Santi corre cuando bebe; lo veo correr; ha bebido |
@@ -279,7 +280,7 @@ Son abstracciones generalizables que orientan al diseñador. Vienen de la teorí
 ### Cuatro tipos de artefactos de diseño
 
 | Artefacto | Definición |
-|---|---|
+| --- | --- |
 | **Heurísticas** | Abstracciones generalizables basadas en la experiencia, el sentido común o la teoría |
 | **Guías de diseño** | Recomendaciones basadas en la **experimentación** |
 | **Patrones de diseño** | Soluciones **probadas** a problemas **recurrentes**, recopiladas de forma sistemática |
@@ -290,7 +291,7 @@ Son abstracciones generalizables que orientan al diseñador. Vienen de la teorí
 Nielsen las formuló tras estudiar **249 problemas de usabilidad**.
 
 | Nº | Heurística | En una calculadora o un torrent |
-|---|---|---|
+| --- | --- | --- |
 | 1 | Visibilidad del estado del sistema | Barra de progreso y columna «Estado» |
 | 2 | Coincidencia entre el sistema y el mundo real | Botones +, −, ×, ÷ como en una calculadora real |
 | 3 | Control y libertad del usuario | Pausar, reanudar, botón C para borrar |
@@ -352,7 +353,7 @@ Fidelidad:
 - **Visual → prototipo vertical**: pocas funciones con mucho detalle.
 
 | Visual | Funcional | Qué es | Para qué |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Baja | Baja | Prototipo en **papel** | Primeras fases, definir funciones y requisitos |
 | Baja | Alta | ***Wireframes*** | Evaluar usabilidad, pruebas de concepto |
 | Alta | Baja | ***Mock-ups*** | Evaluar el flujo del sistema |
@@ -392,7 +393,7 @@ Fidelidad:
 ### Accesibilidad web
 
 | Guía | Para qué |
-|---|---|
+| --- | --- |
 | **WCAG** (*Web Content Accessibility Guidelines*) | Hacer accesible todo el contenido web. Tres niveles de cumplimiento: **A, AA y AAA** |
 | **WAI-ARIA** | Hacer accesibles el **contenido dinámico** y los controles avanzados (JavaScript) |
 
@@ -433,7 +434,7 @@ Tres preguntas: **¿Dónde estoy? ¿Dónde he estado? ¿Dónde puedo ir?**
 Tipos de enlaces:
 
 | Tipo | A dónde llevan |
-|---|---|
+| --- | --- |
 | **Estructurales** | A otras páginas del mismo sitio. Definen su estructura |
 | **Asociativos** | A otros contenidos de la **misma página** |
 | **Embebidos** | A otras páginas o a otros sitios. Información adicional |
@@ -466,7 +467,7 @@ La **utilidad** se refiere solo al uso que se hace del sistema. La **usabilidad*
 Tres papeles del color:
 
 | Color | Uso |
-|---|---|
+| --- | --- |
 | **Subordinado** | Color base: fondos y espacios en blanco |
 | **Principal** | Transmite ideas: texto, títulos |
 | **De realce** | Destaca: enlaces, acciones |
@@ -474,7 +475,7 @@ Tres papeles del color:
 ### Tres listas de heurísticas
 
 | Shneiderman (8 «reglas de oro») | Nielsen y Molich (9) | Nielsen (10) |
-|---|---|---|
+| --- | --- | --- |
 | Consistencia | Diálogo sencillo y natural | Las de la tabla del tema 2.2 |
 | Atajos para usuarios habituales | Lenguaje del usuario | |
 | Retroalimentación informativa | Minimizar la carga de memoria | |
@@ -517,7 +518,7 @@ Técnicas: cuestionarios, entrevistas, grupos de interés y talleres, observaci�
 **Cuestionarios estándar:**
 
 | Sigla | Qué mide |
-|---|---|
+| --- | --- |
 | QUIS | Satisfacción subjetiva con aspectos de la interfaz |
 | CSUQ | Satisfacción con la usabilidad, **19 preguntas** |
 | PUEU | Utilidad percibida y facilidad de uso percibida |
@@ -548,7 +549,7 @@ Un cuestionario debe tener **validez** (mide lo que tiene que medir) y **fiabili
 
 Ejemplo, tomar prestado un libro:
 
-```
+```text
 0. Tomar prestado un libro
    1. Ir a la biblioteca
    2. Encontrar el libro
@@ -568,7 +569,7 @@ Plan 2: hacer 2.1-2.4-2.5. Si no se identifica, hacer 2.2-2.3-2.4-2.5.
 - **KLM** (*Keystroke-Level Model*): asigna un tiempo a cada acción.
 
 | Operador | Significado | Tiempo |
-|---|---|---|
+| --- | --- | --- |
 | K | Pulsar una tecla o botón | 0,2 s |
 | P | Apuntar con el ratón | 1,1 s |
 | H | Cambiar la mano de dispositivo | 0,4 s |
@@ -616,7 +617,7 @@ Cinco preguntas para una metáfora: **estructura, relevancia, representación, c
 - **Variable dependiente**: la que se mide (tiempo, clics, % que termina).
 
 | Diseño | Ventajas | Desventajas |
-|---|---|---|
+| --- | --- | --- |
 | **Entre-sujetos** (participantes distintos) | Sin efectos de orden | Muchos sujetos, las diferencias individuales influyen |
 | **Intra-sujetos** (los mismos) | Pocos sujetos, sin diferencias individuales | Hay que contrabalancear por los efectos de orden |
 | **Emparejados** | Como entre-sujetos con menos diferencias | El emparejamiento nunca es perfecto |
@@ -681,7 +682,7 @@ Cada color ejerce una **triple acción**: **impresiona** (llama la atención), *
 Los significados son de la **cultura occidental**. En Japón y en muchos países islámicos el **blanco simboliza la muerte**.
 
 | Color | Significado |
-|---|---|
+| --- | --- |
 | **Rojo** | Pasión, peligro, vitalidad y acción. El más caliente de los cálidos. Puede despertar agresividad |
 | **Naranja** | Alegría, juventud, calor. Aumenta optimismo y confianza |
 | **Amarillo** | El más luminoso. Buen humor, actividad mental, creatividad |
@@ -699,7 +700,7 @@ Blanco, negro y gris «no son colores»: el **blanco** es la suma de todos, el *
 ## AWT y Swing
 
 | | AWT (`java.awt`) | Swing (`javax.swing`) |
-|---|---|---|
+| --- | --- | --- |
 | Qué es | La biblioteca gráfica original de Java | La biblioteca construida **sobre** AWT |
 | Componentes | «Pesados»: los dibuja el sistema operativo | «Ligeros»: los dibuja Java. Se ven igual en todos los sistemas |
 | Nombres | `Button`, `Frame`, `Label` | Empiezan por **J**: `JButton`, `JFrame`, `JLabel` |
@@ -712,7 +713,7 @@ Por eso un programa Swing importa de los dos paquetes: componentes de `javax.swi
 Una interfaz Swing es un árbol: una ventana contiene paneles, y los paneles contienen componentes u otros paneles.
 
 | Clase | Qué es |
-|---|---|
+| --- | --- |
 | `JFrame` | Ventana principal, con barra de título y botones de cerrar y minimizar |
 | `JDialog` | Cuadro de diálogo. Puede ser modal |
 | `JPanel` | Contenedor intermedio para agrupar componentes |
@@ -743,7 +744,7 @@ Métodos que valen para casi todos: `setText` y `getText`, `setEnabled`, `setVis
 Un *layout manager* decide la posición y el tamaño de los componentes de un contenedor. Se usa en vez de coordenadas fijas para que la ventana se adapte al cambiar de tamaño, de fuente o de sistema operativo.
 
 | *Layout* | Cómo coloca | Por defecto en |
-|---|---|---|
+| --- | --- | --- |
 | `FlowLayout` | En fila, de izquierda a derecha; salta de línea si no caben. Respeta el tamaño preferido | `JPanel` |
 | `BorderLayout` | Cinco zonas: `NORTH`, `SOUTH`, `EAST`, `WEST` y `CENTER`. El centro se queda con el espacio sobrante | `JFrame` (su panel de contenido) |
 | `GridLayout` | Rejilla de filas y columnas con **todas las celdas iguales** | |
@@ -766,7 +767,7 @@ Tres piezas (modelo de delegación de eventos):
 3. **Oyente** (*listener*): el objeto que reacciona. Implementa una interfaz y se **registra** en la fuente con `addXxxListener`.
 
 | Evento | Interfaz oyente | Método | Cuándo se dispara |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `ActionEvent` | `ActionListener` | `actionPerformed` | Clic en un botón, Intro en un `JTextField`, elegir una opción de menú |
 | `MouseEvent` | `MouseListener` | `mouseClicked`, `mousePressed`, `mouseReleased`, `mouseEntered`, `mouseExited` | Acciones del ratón sobre un componente |
 | `KeyEvent` | `KeyListener` | `keyPressed`, `keyReleased`, `keyTyped` | Teclado |
@@ -811,7 +812,7 @@ Swing **no es seguro frente a hilos**. Todo lo que crea o modifica la interfaz d
 ### Las zonas del editor
 
 | Zona | Para qué sirve |
-|---|---|
+| --- | --- |
 | **Projects** | Árbol de proyectos y ficheros |
 | **Navigator** | Árbol de componentes del formulario abierto. Imprescindible para menús, que no se pueden tocar en el diseño |
 | **Palette** | Paleta de componentes para arrastrar |
@@ -839,7 +840,7 @@ Swing **no es seguro frente a hilos**. Todo lo que crea o modifica la interfaz d
 ### Compilar y ejecutar
 
 | Acción | Tecla | Resultado |
-|---|---|---|
+| --- | --- | --- |
 | *Build Project* | **F11** | Compila |
 | *Run Project* | **F6** | Ejecuta. La primera vez pregunta cuál es la clase principal |
 | *Clean and Build* | Mayús + F11 | Borra lo compilado y vuelve a compilar |
@@ -894,7 +895,7 @@ ventana.setVisible(true);
 ```
 
 | Método | Qué hace | Si se olvida |
-|---|---|---|
+| --- | --- | --- |
 | `setDefaultCloseOperation(EXIT_ON_CLOSE)` | Cerrar la ventana termina el programa | Por defecto es `HIDE_ON_CLOSE`: la ventana se oculta y el programa sigue vivo |
 | `pack()` | Ajusta la ventana al tamaño preferido de su contenido | La ventana sale diminuta. Alternativa: `setSize(ancho, alto)` |
 | `setLocationRelativeTo(null)` | Centra en la pantalla | Sale en la esquina superior izquierda |
@@ -1277,7 +1278,7 @@ d) Heredar de `JPanel`
 ## Soluciones
 
 | Nº | Resp. | Por qué |
-|---|---|---|
+| --- | --- | --- |
 | 1 | b | Definición literal de ACM SIGCHI: diseño, evaluación e implementación |
 | 2 | c | Meta = qué. La a) es la tarea (cómo), la b) el dominio y la d) la acción |
 | 3 | c | 4 de ejecución y 3 de evaluación |
@@ -1350,7 +1351,7 @@ Un **componente** es una pieza de software **reutilizable y encapsulada** que se
 Un componente se define por tres cosas:
 
 | | Qué es | En un `JButton` | En nuestro `CampoNumerico` |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Propiedades** | Su estado configurable. Se leen y escriben con *getters* y *setters* | `text`, `enabled`, `font` | `maximoDigitos`, `permitirNegativos` |
 | **Métodos** | Lo que sabe hacer | `doClick()` | `getValor()`, `setValor(int)` |
 | **Eventos** | Lo que comunica hacia fuera | `ActionEvent` | `PropertyChangeEvent` |
@@ -1369,7 +1370,7 @@ NetBeans descubre las propiedades por **introspección** (también llamada refle
 Tipos de propiedades:
 
 | Tipo | Qué es |
-|---|---|
+| --- | --- |
 | **Simple** | Un valor con su *getter* y su *setter* |
 | **Indexada** | Un array, con acceso a cada elemento por índice |
 | **Ligada** (*bound*) | Al cambiar, avisa a los oyentes con un `PropertyChangeEvent` |
@@ -1378,7 +1379,7 @@ Tipos de propiedades:
 ## Tres formas de crear un componente visual
 
 | Forma | Cuándo | Ejemplo |
-|---|---|---|
+| --- | --- | --- |
 | **Heredar** de un componente que ya existe | El nuevo «es un» componente conocido con algo más | `CampoNumerico extends JTextField` |
 | **Componer** varios componentes en un panel | El nuevo «está hecho de» varios | Un `JPanel` con etiqueta, campo y botón |
 | **Dibujarlo** desde cero | Nada de lo que existe se parece | `Semaforo extends JPanel` con `paintComponent` |
@@ -1482,7 +1483,7 @@ public class CampoNumerico extends JTextField {                    // 1
 ```
 
 | Nº | Explicación |
-|---|---|
+| --- | --- |
 | 1 | Hereda de `JTextField`: ya sabe pintarse, seleccionar, copiar y pegar. Solo añadimos el filtro |
 | 2 | Propiedades privadas con valor por defecto. 9 cifras caben siempre en un `int` |
 | 3 | Constructor público sin parámetros: regla 1 del JavaBean |
@@ -1589,7 +1590,7 @@ public class Semaforo extends JPanel {
 ```
 
 | Nº | Explicación |
-|---|---|
+| --- | --- |
 | 1 | Constantes públicas para no usar números sueltos: `setEstado(Semaforo.VERDE)` |
 | 2 | La propiedad. Empieza en rojo |
 | 3 | Tamaño que el componente pide al *layout*. Sin esto, un panel vacío mide casi 0 |
@@ -1699,7 +1700,7 @@ Los componentes internos son privados. Desde fuera solo se ven las propiedades `
 ## Preguntas que puede hacer el profesor
 
 | Pregunta | Respuesta |
-|---|---|
+| --- | --- |
 | ¿Por qué el constructor no tiene parámetros? | Porque el editor visual lo crea con `new` sin argumentos al arrastrarlo desde la paleta |
 | ¿Cómo sabe NetBeans qué propiedades tiene? | Por introspección: busca las parejas `getX` y `setX` |
 | ¿Para qué sirve `firePropertyChange`? | Para avisar a los oyentes de que una propiedad ha cambiado. La convierte en propiedad ligada |
@@ -1712,7 +1713,7 @@ Los componentes internos son privados. Desde fuera solo se ven las propiedades `
 ## Errores típicos
 
 | Síntoma | Causa | Arreglo |
-|---|---|---|
+| --- | --- | --- |
 | El componente no se puede arrastrar al formulario | No tiene constructor sin parámetros, o no está compilado | Añadir el constructor y hacer *Clean and Build* |
 | La propiedad no sale en *Properties* | El *getter* o el *setter* no siguen el patrón de nombres, o no son públicos | `getX` y `setX` públicos, con el mismo tipo |
 | Cambio la propiedad y no se ve | Falta `repaint()` en el *setter* | Añadirlo |
@@ -1965,7 +1966,7 @@ public class TorrentMinimo extends JFrame {
 Imports: `java.awt.GridLayout` y, de `javax.swing`, `BorderFactory`, `JButton`, `JFrame`, `JLabel`, `JPanel`, `JProgressBar`, `SwingUtilities` y `Timer`.
 
 | Nº | Explicación |
-|---|---|
+| --- | --- |
 | 1 | Barra con mínimo 0 y máximo 100: un porcentaje |
 | 2 | Atributo porque lo usan varios métodos |
 | 3 | Escribe «37 %» dentro de la barra |
@@ -1986,7 +1987,7 @@ Con el editor visual de NetBeans es lo mismo: arrastras un `JProgressBar`, un `J
 Está en `examen/simulador-torrent/`, comentada línea a línea. Estructura:
 
 | Zona (`BorderLayout`) | Contenido |
-|---|---|
+| --- | --- |
 | `NORTH` | Panel `FlowLayout`: `JTextField` del nombre, `JSpinner` del tamaño y botón «Añadir descarga» |
 | `CENTER` | `JTable` dentro de un `JScrollPane` |
 | `SOUTH` | Panel con los botones «Pausar» y «Eliminar» a la izquierda y un resumen a la derecha |
@@ -2135,7 +2136,7 @@ Si la versión completa es demasiado para el tiempo del examen, hay un término 
 ### Usabilidad aplicada (para justificar el diseño)
 
 | Decisión | Heurística de Nielsen |
-|---|---|
+| --- | --- |
 | Barra de progreso, velocidad y columna «Estado» | 1. Visibilidad del estado del sistema |
 | Palabras «Descargando», «Pausado», «Completado» | 2. Coincidencia con el mundo real |
 | Pausar, reanudar y eliminar | 3. Control y libertad del usuario |
@@ -2199,7 +2200,7 @@ setJMenuBar(barraMenu);
 ## ¿Qué pasaría si…?
 
 | Situación | Qué ocurre |
-|---|---|
+| --- | --- |
 | Quito `setVisible(true)` | El programa arranca y no se ve nada |
 | Quito `setDefaultCloseOperation(EXIT_ON_CLOSE)` | La ventana se cierra, pero el proceso sigue vivo. En NetBeans se ve el botón de parar activo |
 | Quito `pack()` y no pongo `setSize` | Ventana diminuta, solo la barra de título |
@@ -2216,7 +2217,7 @@ setJMenuBar(barraMenu);
 ## Corrige este error
 
 | Síntoma | Causa | Arreglo |
-|---|---|---|
+| --- | --- | --- |
 | `NullPointerException` al pulsar un botón | Un componente se declaró como atributo y además como variable local en el constructor: el atributo se queda en `null` | Quitar el tipo de la línea del constructor: `campo = new JTextField();` |
 | El botón no hace nada | Falta `addActionListener` | Registrar el oyente |
 | `NumberFormatException` en la consola | `parseInt` o `parseDouble` sin `try/catch` | Envolver en `try/catch` y avisar al usuario |
@@ -2321,7 +2322,7 @@ Simular: `Timer reloj = new Timer(100, e -> avanzar()); reloj.start(); reloj.sto
 ## Plan de repaso
 
 | Sesión | Qué hacer | Tiempo |
-|---|---|---|
+| --- | --- | --- |
 | 1 | Leer la Parte I, temas 1 a 2.4. Hacer los bloques A y B del test | 1 h 30 |
 | 2 | Leer temas 3 a 5 y colores. Hacer el bloque C | 1 h 15 |
 | 3 | Leer la Parte II. Hacer el bloque D. Repetir en NetBeans la calculadora con el editor visual | 1 h 30 |

@@ -1,9 +1,10 @@
+<!-- markdownlint-disable-file MD036 -->
 # Casos prácticos, errores y chuleta
 
 ## ¿Qué pasaría si…?
 
 | Situación | Qué ocurre |
-|---|---|
+| --- | --- |
 | Quito `setVisible(true)` | El programa arranca y no se ve nada |
 | Quito `EXIT_ON_CLOSE` | La ventana se cierra pero el proceso sigue vivo (en NetBeans, el botón rojo de parar sigue activo) |
 | Quito `pack()` y no pongo `setSize` | Ventana diminuta, solo la barra de título |
@@ -23,7 +24,7 @@
 ## Corrige este error
 
 | Síntoma | Causa | Arreglo |
-|---|---|---|
+| --- | --- | --- |
 | `NullPointerException` al pulsar un botón | El componente se declaró como atributo y **otra vez** como variable local en el constructor: el atributo sigue siendo `null` | En el constructor, `campo = new JTextField();` sin el tipo delante |
 | El botón no hace nada | No tiene oyente (`addActionListener`) o en NetBeans no se le asignó el evento | Doble clic en el botón o *Events › actionPerformed* |
 | `NumberFormatException` en *Output* | `parseDouble` con texto que no es número (o con coma) | `replace(',', '.')` y `try/catch` |

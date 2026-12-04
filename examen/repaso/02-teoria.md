@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD011 MD025 -->
 # Interacción persona-ordenador (tema 1)
 
 ## Idea central y definiciones
@@ -20,7 +21,7 @@ Un producto interactivo se diseña pensando en **quién** lo va a usar, **qué**
 **Objetivos de la IPO**: desarrollar o mejorar la **seguridad**, la **utilidad** (qué puede hacer el sistema), la **efectividad**, la **eficiencia** (el botón más usado, el más cercano) y la **usabilidad** (fácil de usar, de aprender y libre de errores).
 
 | Año | Hito (según los apuntes) |
-|---|---|
+| --- | --- |
 | 1963 | Primer ratón: **Douglas Engelbart**, Stanford |
 | 1968 | *The Demo* («la madre de todas las demos») de Engelbart |
 | 1981 | Primer dispositivo comercial con ratón: **Xerox Star 8010** |
@@ -31,7 +32,7 @@ Los tres «héroes» de la IPO que citan los apuntes: **Don Norman**, **Ben Shne
 ## Factores para que un objeto se pueda usar
 
 | Factor | Qué significa | Ejemplo |
-|---|---|---|
+| --- | --- | --- |
 | **Visibilidad** | Los controles se ven | Un botón que no está escondido |
 | **Causalidad** | Se ve el efecto de lo que haces | Pulsas y algo cambia al instante |
 | **Restricciones visibles** | El diseño impide el uso incorrecto | Una puerta que solo se empuja por un lado |
@@ -53,7 +54,7 @@ Los tres «héroes» de la IPO que citan los apuntes: **Don Norman**, **Ben Shne
 ## Vocabulario del modelo de interacción
 
 | Término | Definición | Ejemplo |
-|---|---|---|
+| --- | --- | --- |
 | **Dominio** | Área de habilidad y conocimiento del mundo real | Administración pública |
 | **Meta** | **Qué** quiere conseguir el usuario | Hacer una solicitud |
 | **Tarea** | **Cómo** conseguir la meta con un dispositivo concreto | Por carta o por email |
@@ -112,7 +113,7 @@ Es el **canal** por el que se comunican usuario y ordenador. Tiene dos caras:
 ## Los nueve tipos
 
 | Tipo | Lo esencial |
-|---|---|
+| --- | --- |
 | 1. **Comandos** | Terminal. Eficiente, precisa y veloz, pero difícil de aprender. Alternativa para personas con discapacidad visual |
 | 2. **WIMP y GUI** | Ventanas, iconos, menús y puntero. La primera WIMP la diseñó **Xerox** |
 | 3. **Multimedia** | Combina varios medios. Mejora el aprendizaje y la aceptación |
@@ -143,7 +144,7 @@ Las ventanas se inventaron para superar el límite físico de la pantalla. Forma
 ```
 
 | | MDI (*Multiple Document Interface*) | SDI (*Single Document Interface*) | TDI (*Tabbed Document Interface*) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Centrada en | La **aplicación** | El **documento** | Variante de MDI con **pestañas** (*workbook*) |
 | Ventajas | Conserva recursos, espacio coordinado, varios documentos a la vista | Menús y barras reflejan lo que se ve, menos complejidad visual | Cambio rápido entre documentos |
 | Desventajas | Los menús cambian según el documento; las hijas no salen del área de la madre (se pierde la ventaja de varias pantallas) | No se agrupan documentos relacionados; la barra de tareas se llena | |
@@ -159,7 +160,7 @@ Las ventanas se inventaron para superar el límite físico de la pantalla. Forma
 ## Iconos y menús
 
 | Correspondencia del icono | Ejemplo |
-|---|---|
+| --- | --- |
 | **Similar** | La imagen de un fichero para un fichero |
 | **Analógica** | Unas tijeras para «cortar» |
 | **Arbitraria** | Una X para «borrar» |
@@ -223,7 +224,7 @@ Las **metáforas** (papelera, carpeta, escritorio) ayudan porque combinan algo c
 **Razonamiento:**
 
 | Tipo | Qué es | Ejemplo de los apuntes |
-|---|---|---|
+| --- | --- | --- |
 | **Deductivo** | De lo general a lo particular, con lógica | Pedro es persona; las personas comen pescado; Pedro come pescado |
 | **Inductivo** | Generalizar a partir de casos | Veo un avión con hélices; todos los aviones las tienen |
 | **Abductivo** | Explicar un efecto por su causa probable | Santi corre cuando bebe; lo veo correr; ha bebido |
@@ -252,7 +253,7 @@ Los principios de diseño son **abstracciones generalizables** que orientan al d
 Nielsen las sacó de analizar **249 problemas de usabilidad**. Salen en tres temas (2.2, 3.2 y 4.2) y en **todos** los exámenes de la UC3M: apréndelas de memoria y con un ejemplo cada una.
 
 | Nº | Heurística | Ejemplo en la calculadora o el torrent |
-|---|---|---|
+| --- | --- | --- |
 | 1 | **Visibilidad del estado del sistema** | Barra de progreso, «Descargando…», la expresión «125 +» encima del visor |
 | 2 | **Coincidencia entre el sistema y el mundo real** | Teclas +, −, ×, ÷ como una calculadora de verdad; palabras «Pausada», «Completada» |
 | 3 | **Control y libertad del usuario** | Pausar, reanudar, cancelar; C, CE y ⌫ |
@@ -274,7 +275,7 @@ Nielsen las sacó de analizar **249 problemas de usabilidad**. Salen en tres tem
 Así las preguntaron en los exámenes de 2016 y 2017 (dan un problema, dices la heurística)[[n: Ejemplos oficiales. 2016: «el botón Borrar campos es demasiado llamativo» → **prevención de errores**; «los enlaces no están subrayados» → **consistencia y estándares**; «los documentos se listan por un código raro en vez de por título» → **coincidencia con el mundo real**; «el formulario pide los datos personales cada vez que entras» → **flexibilidad y eficiencia**. 2017: «hay *feedback* visual de qué opción está seleccionada» → **visibilidad del estado**; «las etiquetas usan terminología familiar» → **coincidencia con el mundo real**; «las áreas se agrupan y se distinguen con cabeceras» → **estética y diseño minimalista**; «el experto puede definir macros y atajos» → **flexibilidad y eficiencia**; «es fácil moverse entre ventanas solapadas» → **control y libertad**.]]:
 
 | Problema detectado | Heurística |
-|---|---|
+| --- | --- |
 | El botón «Borrar campos» es demasiado llamativo | Prevención de errores |
 | Los enlaces no están subrayados | Consistencia y estándares |
 | Los productos aparecen por un código raro, no por su nombre | Coincidencia con el mundo real |
@@ -386,7 +387,7 @@ Técnicas: **voz** (salida, reconocimiento y diálogo), **háptica** (tacto: Bra
 ## Accesibilidad web
 
 | Guía | Para qué |
-|---|---|
+| --- | --- |
 | **WCAG** (*Web Content Accessibility Guidelines*) | Que todo el contenido web sea accesible. Niveles **A, AA y AAA** |
 | **WAI-ARIA** (*Accessible Rich Internet Applications*) | Hacer accesibles el **contenido dinámico** y los controles avanzados (JavaScript) |
 
@@ -415,7 +416,7 @@ Herramientas: **TAW** (Test de Accesibilidad Web), validador del W3C, WebAIM.
 Las tres preguntas de la navegación: **¿Dónde estoy? ¿Dónde he estado? ¿Dónde puedo ir?**
 
 | Tipo de enlace | A dónde lleva |
-|---|---|
+| --- | --- |
 | **Estructural** | A otras páginas del **mismo sitio**. Define su estructura |
 | **Asociativo** | A otro contenido de la **misma página** |
 | **Embebido** | A otras páginas o a **otros sitios**. Información adicional |
@@ -433,7 +434,7 @@ Según Nielsen, lo que hace que un enlace parezca enlace es el **color azul** (y
 - Legibilidad: alto contraste, líneas de unos **60 caracteres**, fuente de **11 a 13 puntos**, **sin mayúsculas** en texto corrido, alineado a la izquierda.
 
 | Papel del color | Uso |
-|---|---|
+| --- | --- |
 | **Subordinado** | Color base: fondos y espacios |
 | **Principal** | Transmite: texto y títulos |
 | **De realce** | Destaca: enlaces y acciones |
@@ -441,7 +442,7 @@ Según Nielsen, lo que hace que un enlace parezca enlace es el **color azul** (y
 ## Tres listas de heurísticas
 
 | Shneiderman: 8 «reglas de oro» | Nielsen y Molich: 9 | Nielsen: 10 |
-|---|---|---|
+| --- | --- | --- |
 | Consistencia | Diálogo sencillo y natural | Las del apartado 4 |
 | Atajos para usuarios habituales | Hablar el lenguaje del usuario | |
 | Retroalimentación informativa | Minimizar la carga de memoria | |
@@ -461,7 +462,7 @@ Según Nielsen, lo que hace que un enlace parezca enlace es el **color azul** (y
 Los patrones tienen letra y número por familias. Los que salieron en los exámenes de 2016 y 2017:
 
 | Patrón | Qué dice |
-|---|---|
+| --- | --- |
 | **B3** *Hierarchical organization* | Organizar el contenido en jerarquía |
 | **C1** *Homepage portal* | La portada dedica el 95 % del espacio al 95 % de los visitantes |
 | **D7** *Inverted-pyramid writing style* | Titular conciso y descriptivo primero, detalles después |
@@ -500,7 +501,7 @@ Un **requisito** declara **qué** debe hacer un producto o **cómo** debe hacerl
 Técnicas: cuestionarios, entrevistas, grupos de interés y talleres, observación, estudio de documentación y software de registro (*key-loggers*, grabaciones de vídeo, notas). Se combinan[[n: En el examen de 2017 preguntaron cuáles de estas son técnicas de recogida de datos: grabaciones de vídeo, *key-loggers*, heurísticas de Nielsen, notas. La respuesta era vídeo, *key-loggers* y notas. Las **heurísticas de Nielsen NO** son una técnica de recogida de datos: son un artefacto de diseño que se usa en la **evaluación** heurística. Trampa clásica.]].
 
 | Cuestionario | Qué mide |
-|---|---|
+| --- | --- |
 | **QUIS** | Satisfacción subjetiva con aspectos de la interfaz |
 | **CSUQ** | Satisfacción con la usabilidad, **19 preguntas** |
 | **PUEU** | Utilidad percibida y facilidad de uso percibida |
@@ -550,7 +551,7 @@ En 2018 pidieron una HTA de una app de rutas («buscar y guardar en favoritos el
 - **KLM** (*Keystroke-Level Model*): **predice el tiempo** que tarda un experto en hacer una tarea **sin errores** asignando un tiempo a cada acción.
 
 | Operador KLM | Significado | Tiempo |
-|---|---|---|
+| --- | --- | --- |
 | **K** | Pulsar una tecla o botón | 0,2 s |
 | **P** | Apuntar con el ratón | 1,1 s |
 | **H** | Mover la mano de un dispositivo a otro | 0,4 s |
@@ -606,7 +607,7 @@ Transforma los requisitos en un **modelo conceptual**: qué hace el sistema, có
 - **Variable independiente**: la que **manipula** el investigador (edad, dispositivo). **Dependiente**: la que se **mide** (tiempo, clics, % que acaba).
 
 | Diseño experimental | Ventajas | Desventajas |
-|---|---|---|
+| --- | --- | --- |
 | **Entre-sujetos** (grupos distintos) | Sin efectos de orden | Muchos sujetos; influyen las diferencias individuales |
 | **Intra-sujetos** (los mismos en todo) | Pocos sujetos; sin diferencias individuales | Hay que **contrabalancear** el orden |
 | **Emparejados** | Como entre-sujetos con menos diferencias | El emparejamiento nunca es perfecto |
@@ -670,7 +671,7 @@ Paradigmas conceptuales: tiempo compartido, unidades de vídeo (**Sketchpad**, 1
 Cada color ejerce una **triple acción**: **impresiona** (llama la atención), **expresa** (provoca una emoción) y **construye** (se vuelve símbolo y comunica una idea). Los significados son de la **cultura occidental**: en Japón y en muchos países islámicos, el **blanco** simboliza la **muerte**.
 
 | Color | Significado |
-|---|---|
+| --- | --- |
 | **Rojo** | Pasión, peligro, vitalidad, acción. El más caliente. Puede despertar agresividad |
 | **Naranja** | Alegría, juventud, calor. Optimismo y confianza |
 | **Amarillo** | El más luminoso. Buen humor, actividad mental, creatividad |
