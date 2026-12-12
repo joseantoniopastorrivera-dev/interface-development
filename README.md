@@ -13,6 +13,39 @@
 
 ---
 
+## Getting started
+
+```powershell
+git clone https://github.com/joseantoniopastorrivera-dev/interface-development.git
+cd interface-development
+```
+
+Every Java project is a Maven project for JDK 17. Open its folder in NetBeans (*File > Open Project*) and press **Run (F6)**, or build and run it from a terminal:
+
+```powershell
+cd unidad-2-editores-visuales-netbeans/calculadora-simple
+mvn package
+java -cp target/classes es.isidraguzman.di.calculadora.Calculadora
+```
+
+<details>
+<summary><b>Every runnable project and its main class</b></summary>
+
+| Project | Main class |
+| --- | --- |
+| `unidad-2-editores-visuales-netbeans/calculadora-simple/` | `es.isidraguzman.di.calculadora.Calculadora` |
+| `examen/calculadora-clasica/` | `es.isidraguzman.di.calculadora.CalculadoraClasica` |
+| `examen/componentes-propios/` | `es.isidraguzman.di.componentes.DemoComponentes` |
+| `examen/simulador-torrent/` | `es.isidraguzman.di.torrent.SimuladorTorrent` |
+
+The review PDF is rebuilt with `python examen/herramientas-repaso/generar.py`, which needs the Python packages `markdown` and `pypdf` and Node with `playwright-core` (`npm install` in `examen/herramientas-repaso/`).
+
+</details>
+
+The repo has no unit tests. GitHub Actions runs markdownlint on every Markdown file for each pull request and each push to `main`; run the same check locally with `npx markdownlint-cli2 "**/*.md"`.
+
+---
+
 ## Virtual classroom
 
 | Folder | Contents |
@@ -46,7 +79,7 @@
 | [`practicas/`](practicas/) | `tecnologias-web.pdf` (HTML5, CSS3, JavaScript and jQuery, the basis of every practical) and one folder per practical: 1 HTML5 and CSS3, 2 JavaScript and jQuery, 3 design methodology and prototyping |
 | [`caso-practico/`](caso-practico/) | Case study brief (topic 4) |
 | [`recursos/`](recursos/) | Reference books for the whole course in `libros/`: Swing (Javanotes 9), JavaFX and computer graphics |
-| [`examen/`](examen/) | My exam preparation: study guide (`guia-estudio-examen-di.md` and `.pdf`), the review PDF with a linked index, diagrams and a bank of 85 questions (`repaso-examen-di.pdf`, built from `repaso/` with `herramientas-repaso/generar.py`), and three supporting Maven projects for NetBeans: `calculadora-clasica/` (Windows style), `componentes-propios/` (`CampoNumerico` and `Semaforo`) and `simulador-torrent/` (minimal torrent client with menu and table). Not to be confused with `examenes/`, which holds past papers |
+| [`examen/`](examen/) | My exam preparation: study guide (`guia-estudio-examen-di.md` and `.pdf`), the review PDF with a linked index, diagrams and a bank of 85 questions (`repaso-examen-di.pdf`, built from `repaso/` with `herramientas-repaso/generar.py`), and three supporting Maven projects for NetBeans: `calculadora-clasica/` (Windows style), `componentes-propios/` (`CampoNumerico` and `Semaforo`) and `simulador-torrent/` (minimal torrent client with menu and table), with their screenshots in `img/`. `fallos.md` logs the test questions I miss until I answer each one right twice. Not to be confused with `examenes/`, which holds past papers |
 | [`examenes/`](examenes/) | Past papers for the whole subject from the January 2016, 2017 and 2018 sittings, with solutions |
 
 ---
@@ -68,4 +101,4 @@ Free books whose licence allows redistribution, downloaded from the author's or 
 
 | | Name | GitHub | Role |
 | --- | --- | --- | --- |
-| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Creator |
