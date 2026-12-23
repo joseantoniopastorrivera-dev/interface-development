@@ -1365,7 +1365,7 @@ En Java, un componente visual reutilizable es un **JavaBean**.
 3. **Serializable** (implementa `java.io.Serializable`), para poder guardar su estado. Esto se llama **persistencia**. Si heredas de un componente Swing, ya lo es.
 4. Comunica los cambios mediante **eventos**.
 
-NetBeans descubre las propiedades por **introspección** (también llamada reflexión): examina la clase, encuentra las parejas `get` y `set` y las muestra en la ventana *Properties*. Por eso el patrón de nombres no es opcional.
+NetBeans descubre las propiedades por **introspección** (también llamada reflexión): examina la clase, encuentra las parejas `get` y `set` y las muestra en la ventana *Properties*. Por eso el patrón de nombres es obligatorio.
 
 Tipos de propiedades:
 
@@ -1508,7 +1508,7 @@ public class CampoNumerico extends JTextField {                    // 1
 | 22 | Método propio para escribir un número |
 | 23 | Privado: detalle interno que no forma parte de la interfaz pública |
 
-**Por qué `KeyAdapter` y no otra cosa.** Es la forma más corta de explicar y de escribir en un examen. Su límite: no filtra el texto **pegado** con Ctrl + V. La solución completa es un `DocumentFilter` sobre el documento del campo, que intercepta cualquier inserción. Si te preguntan por esa limitación, esa es la respuesta.
+**Por qué `KeyAdapter` y no otra cosa.** Es la forma más corta de explicar y de escribir en un examen. Su límite: no filtra el texto **pegado** con Ctrl + V. La solución completa es un `DocumentFilter` sobre el documento del campo, que intercepta cualquier inserción; responde eso si te preguntan por la limitación.
 
 ## Ejemplo 2: `Semaforo` (dibujado)
 
@@ -1625,7 +1625,7 @@ semaforo.addPropertyChangeListener("estado",         // se escucha su evento
         evento -> etiquetaEstado.setText("Estado: " + evento.getNewValue()));
 ```
 
-El semáforo no sabe que existe la etiqueta. Solo avisa de que cambió, y quien quiera reacciona. Eso es **bajo acoplamiento**, y es lo que hace reutilizable a un componente.
+El semáforo no sabe que existe la etiqueta: solo avisa de que cambió, y quien quiera reacciona. Ese **bajo acoplamiento** es lo que hace reutilizable a un componente.
 
 ## Modificaciones que podrían pedir
 
@@ -1889,7 +1889,7 @@ case "√" -> {
 
 ## Simulador de torrent
 
-La idea de toda interfaz simulada: **no hay lógica real**. Un `javax.swing.Timer` cambia la interfaz cada poco tiempo para que parezca que pasa algo.
+Una interfaz simulada **no tiene lógica real**: un `javax.swing.Timer` cambia la interfaz cada poco tiempo para que parezca que pasa algo.
 
 ### Versión mínima (la que hay que saber de memoria)
 

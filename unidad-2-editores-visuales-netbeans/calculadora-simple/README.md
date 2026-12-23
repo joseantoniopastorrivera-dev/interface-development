@@ -1,6 +1,6 @@
 # Calculadora sencilla con Swing
 
-Ejemplo de referencia para repasar la Unidad 2. Está basado en `SimpleCalc`, de **Javanotes 9 Swing Edition** (capítulo 6, en [`recursos/libros/swing/javanotes-9-swing-edition.pdf`](../../recursos/libros/swing/javanotes-9-swing-edition.pdf)). Está traducido y comentado línea a línea. Todo el código está en [`Calculadora.java`](src/main/java/es/isidraguzman/di/calculadora/Calculadora.java).
+Ejemplo de referencia para repasar la Unidad 2. Está basado en `SimpleCalc`, de **Javanotes 9 Swing Edition** (capítulo 6, en [`recursos/libros/swing/javanotes-9-swing-edition.pdf`](../../recursos/libros/swing/javanotes-9-swing-edition.pdf)) y está traducido y comentado línea a línea. Todo el código está en [`Calculadora.java`](src/main/java/es/isidraguzman/di/calculadora/Calculadora.java).
 
 ```text
 ┌──────────────────────────────┐
@@ -55,7 +55,7 @@ Este ejemplo está escrito a mano. En clase usaréis el **editor visual**, que g
 5. Doble clic en cada botón: NetBeans crea `botonSumarActionPerformed(...)`. Ahí va la lógica de `actionPerformed` de este ejemplo: leer con `parseDouble` dentro de `try/catch`, calcular y hacer `resultado.setText(...)`.
 6. El código en gris (`initComponents()`) lo genera el editor y **no se puede editar a mano**. Para cambiarlo, usa la vista *Design* y las *Properties*.
 
-Diferencia clave: con el editor visual cada botón tiene **su propio método** de evento. Aquí hay **un único** `actionPerformed` que mira `getActionCommand()`. Las dos formas son correctas; conviene saber explicar ambas.
+Con el editor visual cada botón tiene **su propio método** de evento; aquí hay **un único** `actionPerformed` que mira `getActionCommand()`. Las dos formas son correctas; conviene saber explicar ambas.
 
 ## Licencia
 

@@ -93,7 +93,7 @@ Un *layout manager* decide **posición y tamaño** de los componentes de un cont
 
 > **Pregunta de test.** `JPanel` → `FlowLayout`. `JFrame` → `BorderLayout`. `GridLayout` = celdas iguales. NetBeans (*Free Design*) → `GroupLayout`.
 
-La calculadora es el ejemplo perfecto de por qué se combinan: `BorderLayout` para el reparto general y `GridLayout` para el teclado[[n: Por qué no se usa *Free Design* (el modo por defecto de NetBeans) para el teclado: con 24 botones habría que alinearlos uno a uno y, al agrandar la ventana, no crecerían igual. Con `GridLayout(6, 4)` basta soltar los botones y todos miden lo mismo y crecen a la vez. Es una decisión de diseño que conviene saber justificar: consistencia (heurística 4) y menos trabajo.]].
+La calculadora combina dos *layouts*: `BorderLayout` para el reparto general y `GridLayout` para el teclado[[n: Por qué no se usa *Free Design* (el modo por defecto de NetBeans) para el teclado: con 24 botones habría que alinearlos uno a uno y, al agrandar la ventana, no crecerían igual. Con `GridLayout(6, 4)` basta soltar los botones y todos miden lo mismo y crecen a la vez. Es una decisión de diseño que conviene saber justificar: consistencia (heurística 4) y menos trabajo.]].
 
 ## Eventos y oyentes
 

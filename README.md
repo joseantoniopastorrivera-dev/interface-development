@@ -38,7 +38,7 @@ java -cp target/classes es.isidraguzman.di.calculadora.Calculadora
 | `examen/componentes-propios/` | `es.isidraguzman.di.componentes.DemoComponentes` |
 | `examen/simulador-torrent/` | `es.isidraguzman.di.torrent.SimuladorTorrent` |
 
-The review PDF is rebuilt with `python examen/herramientas-repaso/generar.py`, which needs the Python packages `markdown` and `pypdf` and Node with `playwright-core` (`npm install` in `examen/herramientas-repaso/`).
+Rebuild the review PDF with `python examen/herramientas-repaso/generar.py`, which needs the Python packages `markdown` and `pypdf` and Node with `playwright-core` (`npm install` in `examen/herramientas-repaso/`).
 
 </details>
 
