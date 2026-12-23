@@ -375,7 +375,7 @@ Un prototipo puede ser un boceto, un *storyboard*, una presentación, un vídeo,
   Truco: «E-F-S-P-T-M-T»  Ella Funciona Siempre Para Todos, Mira Tú
 ```
 
-En el examen de 2018 pidieron completar huecos con «accesibilidad» o «usabilidad»: que personas que hablan **idiomas distintos** puedan usar el sistema igual es **accesibilidad**[[n: Es la idea que más sorprende: la accesibilidad no es solo discapacidad física. Los apuntes incluyen como factores de diversidad la edad, la experiencia, la cultura, el idioma y la clase social. Si el enunciado habla de «que todo el mundo pueda usarlo» (idioma, discapacidad, edad), es accesibilidad; si habla de «que sea fácil, rápido y agradable», es usabilidad.]].
+En el examen de 2018 pidieron completar huecos con «accesibilidad» o «usabilidad»: que personas que hablan **idiomas distintos** puedan usar el sistema igual es **accesibilidad**[[n: La accesibilidad no es solo discapacidad física: los apuntes incluyen como factores de diversidad la edad, la experiencia, la cultura, el idioma y la clase social. Si el enunciado habla de «que todo el mundo pueda usarlo» (idioma, discapacidad, edad), es accesibilidad; si habla de «que sea fácil, rápido y agradable», es usabilidad.]].
 
 ## Diversidad y técnicas de interacción
 

@@ -62,7 +62,7 @@ Acertar suma 1 y fallar resta ⅓. Lo que decide si contestas es **cuántas opci
 | Descartas dos | 1 de 2 | ½ − ½ · ⅓ = **+0,33** | Contesta siempre |
 | La sabes | 1 | **+1** | Contesta |
 
-La penalización de −⅓ con 4 opciones está calculada para que contestar al azar valga exactamente 0[[n: Es la «corrección por azar» clásica: con *k* opciones, la penalización justa es 1/(k − 1). Con 4 opciones, 1/3. Así, quien responde todo al azar saca de media un 0, igual que quien lo deja en blanco. Por eso la regla de oro es contestar si puedes quitar al menos una opción: en cuanto descartas una, la esperanza pasa a ser positiva.]]. Por eso la regla es sencilla: **si puedes quitar al menos una opción con seguridad, contesta; si las cuatro te parecen igual de posibles, déjala en blanco.**
+La penalización de −⅓ con 4 opciones está calculada para que contestar al azar valga exactamente 0[[n: Es la «corrección por azar» clásica: con *k* opciones, la penalización justa es 1/(k − 1). Con 4 opciones, 1/3. Así, quien responde todo al azar saca de media un 0, igual que quien lo deja en blanco. En cuanto descartas una opción, la esperanza pasa a ser positiva.]]. Por eso, **si puedes quitar al menos una opción con seguridad, contesta; si las cuatro te parecen igual de posibles, déjala en blanco.**
 
 ```esquema Las tres vueltas al test
  1ª vuelta ──► contesta solo las que SABES          (rápido, sin dudar)

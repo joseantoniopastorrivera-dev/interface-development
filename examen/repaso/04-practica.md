@@ -78,7 +78,7 @@ Y para probar sin compilar: el botón del ojo, ***Preview Design***, encima del 
   Los 29 botones llaman al MISMO método: botonPulsado(evt)
 ```
 
-La idea clave que lo hace rápido: **un único método para los 29 botones**. Cada botón manda su propio texto en el evento (`evt.getActionCommand()` devuelve «7», «+», «CE»…), y un `switch` decide qué hacer. Así no hay que renombrar 29 variables ni escribir 29 métodos[[n: Es la misma idea que el `actionPerformed` común de la calculadora sencilla de clase, que distinguía el botón con `getActionCommand()`. La alternativa, un método por botón (`boton7ActionPerformed`, `boton8ActionPerformed`…), también es correcta pero son 29 métodos casi iguales: rompe el principio de no repetir código (DRY) y multiplica los sitios donde equivocarse.]].
+Se programa rápido porque hay **un único método para los 29 botones**. Cada botón manda su propio texto en el evento (`evt.getActionCommand()` devuelve «7», «+», «CE»…), y un `switch` decide qué hacer. Así no hay que renombrar 29 variables ni escribir 29 métodos[[n: Es la misma idea que el `actionPerformed` común de la calculadora sencilla de clase, que distinguía el botón con `getActionCommand()`. La alternativa, un método por botón (`boton7ActionPerformed`, `boton8ActionPerformed`…), también es correcta pero son 29 métodos casi iguales: rompe el principio de no repetir código (DRY) y multiplica los sitios donde equivocarse.]].
 
 ## Paso a paso en el editor visual
 
